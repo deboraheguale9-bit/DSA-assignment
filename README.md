@@ -23,7 +23,7 @@ This project was built for the Data Structures and Algorithms course. It simulat
 
 Open your terminal in the project directory and run the following commands:
 
-### 1. Run the Demonstration
+###  Run the Demonstration
 To see the playlists in action (including the Section 7 test scenario of adding A, B, C, deleting B, and reversing):
 
 
